@@ -14,7 +14,7 @@
   <meta property="og:title" content="Flávia Pouillies — Design Estratégico, Branding &amp; Produtos Digitais" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Flávia Pouillies — Design Estratégico, Branding &amp; Produtos Digitais" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2232%22%20fill%3D%22%239b72cf%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2254%22%20text-anchor%3D%22middle%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2260%22%20font-weight%3D%22600%22%20fill%3D%22%23ffffff%22%3Ef%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2232%22%20fill%3D%22%23000000%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2254%22%20text-anchor%3D%22middle%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2260%22%20font-weight%3D%22600%22%20fill%3D%22%23ffffff%22%3EF%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -40,7 +40,7 @@
         "Produtos Digitais",
         "DesignOps",
         "Design Systems",
-        "UX Research",
+        "UX Research"
       ]
     }
   </script>
@@ -191,6 +191,7 @@
       place-items: center;
       padding: clamp(84px, 10vw, 136px) var(--section-pad-x);
       text-align: center;
+      clip-path: inset(0);
     }
 
     .hero-stage.no-gl {
@@ -274,6 +275,63 @@
     .span-7 { grid-column: span 7; }
     .span-5 { grid-column: span 5; }
     @media (max-width: 900px) { .span-7, .span-5 { grid-column: span 12; } }
+
+    .edu-table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    @media (max-width: 760px) {
+      .bento-grid, .experience-stack, .mcf-bento, .inner-bento { gap: 14px; }
+      .section-heading { text-align: left; }
+    }
+    @media (max-width: 640px) {
+      body { font-size: 16px; }
+      .top-bar-inner {
+        padding: 10px 16px;
+        gap: 10px;
+        flex-wrap: nowrap;
+        align-items: center;
+      }
+      .brand-mark {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        min-width: 0;
+      }
+      .top-bar-actions {
+        gap: 8px;
+        flex-wrap: nowrap;
+        flex-shrink: 0;
+      }
+      .lang-btn { padding: 6px 10px; font-size: 0.74rem; }
+      .top-contact-link { padding: 7px 13px; font-size: 0.8rem; white-space: nowrap; }
+      .hero-stage { min-height: calc(100svh - 60px); padding: 72px 16px; clip-path: inset(0); }
+      .hero-inner { width: 100%; padding: 0 4px; }
+      .hero-title { font-size: clamp(34px, 10.5vw, 52px); text-align: center; }
+      .hero-subtitle { font-size: clamp(16px, 4.3vw, 20px); margin-top: 16px; text-align: center; }
+      .bento-card, .company-block { border-radius: 20px; padding: 20px; text-align: left; }
+      .mcf-card, .inner-tile { padding: 18px; border-radius: 16px; text-align: left; }
+      .company-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 18px;
+        padding-bottom: 16px;
+      }
+      .company-identity { width: 100%; align-items: center; gap: 12px; }
+      .company-heading .meta-line { text-align: left; width: 100%; padding-left: 52px; }
+      .progression-rail { padding-left: 22px; gap: 24px; }
+      .progression-rail::before { left: 4px; }
+      .role-step { text-align: left; }
+      .role-step::before { left: -22px; width: 9px; height: 9px; }
+      .role-step .meta-line { padding-left: 0; }
+      .exp-paragraphs, .lead-copy, ul.clean-list { text-align: left; }
+      .chip-row { gap: 8px; }
+      .edu-table { font-size: 0.86rem; }
+      .edu-table th, .edu-table td { padding: 10px 8px; vertical-align: middle; }
+      .edu-cell { gap: 8px; align-items: center; }
+      .edu-cell .company-mark { width: 32px; height: 32px; flex-basis: 32px; }
+      .contact-row { flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 16px; }
+      .contact-link { font-size: 16px; overflow-wrap: anywhere; }
+      .site-footer { padding: 22px 16px; text-align: center; }
+    }
 
     .card-title { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.015em; margin-bottom: 10px; }
 
@@ -611,7 +669,7 @@
         <div class="bento-grid">
           <article class="bento-card span-7">
             <h3 class="card-title" data-i18n="eduCardTitle">Formação acadêmica</h3>
-            <table class="edu-table">
+            <div class="edu-table-wrap"><table class="edu-table">
               <thead>
                 <tr>
                   <th scope="col" data-i18n="eduColProgram"></th>
@@ -636,7 +694,7 @@
                   <td data-i18n="edu3Meta"></td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </article>
 
           <article class="bento-card span-5">
@@ -724,7 +782,7 @@
           cert3: "Estratégia de Marca e Arquitetura de Ecossistemas Digitais",
           cert4: "Português (nativo/bilíngue), Inglês (profissional pleno), Espanhol (limitado) e Francês (elementar)",
           contactHeading: "Contato",
-          contactCopy: "Disponível para conversas executivas, consultoria estratégica e projetos de marca ou produto.",
+          contactCopy: "Disponível para consultoria estratégica e projetos de marca ou produto.",
           footerCopy: "2026 Flávia Pouillies · Todos os direitos reservados"
         },
         en: {
@@ -779,7 +837,7 @@
           cert3: "Brand Strategy & Digital Ecosystem Architecture",
           cert4: "Portuguese (native/bilingual), English (full professional), Spanish (limited), French (elementary)",
           contactHeading: "Contact",
-          contactCopy: "Available for executive conversations, strategic advisory, and brand or product initiatives.",
+          contactCopy: "Available for strategic advisory and brand or product initiatives.",
           footerCopy: "2026 Flávia Pouillies · All rights reserved"
         }
       };
@@ -1043,6 +1101,7 @@ void main() {
           if (reduced) renderFrame(18.0);
         }) : null;
         ro?.observe(stageEl);
+        window.addEventListener("orientationchange", resize, { passive: true });
 
         const io = typeof IntersectionObserver !== "undefined" ? new IntersectionObserver((entries) => {
           inView = entries.some((entry) => entry.isIntersecting);
