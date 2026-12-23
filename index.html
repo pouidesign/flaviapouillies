@@ -417,7 +417,7 @@
       border-radius: 11px;
       display: block;
     }
-    .company-heading .meta-line { margin-bottom: 0; text-align: right; }
+    .company-heading .meta-line { margin-bottom: 0; text-align: left; }
 
     .experience-stack { display: grid; gap: clamp(28px, 3.6vw, 48px); }
     .exp-paragraphs { display: grid; gap: 14px; color: var(--ink-secondary); }
@@ -457,7 +457,8 @@
       background: var(--rail-color);
     }
 
-    .role-step { position: relative; }
+    .role-step { position: relative; text-align: left; }
+    .role-step .card-title, .role-step .meta-line { text-align: left; }
     .role-step::before {
       content: "";
       position: absolute;
@@ -576,7 +577,7 @@
     <section class="hero-stage" id="fluxoStage" data-i18n-aria-label="heroAriaLabel">
       <canvas id="fluxoCanvas" aria-hidden="true"></canvas>
       <div class="hero-inner">
-        <h1 class="hero-title">Flávia Pouillies</h1>
+        <h1 class="hero-title">Flávia&nbsp;Pouillies</h1>
         <p class="hero-subtitle" data-i18n="heroSubtitle">Design Estratégico, Branding <span class="nowrap-phrase">&amp; Produtos Digitais</span></p>
       </div>
     </section>
@@ -614,22 +615,26 @@
               </div>
             </div>
 
-            <div class="exp-paragraphs">
-              <p data-i18n="mcfCopy1"></p>
-              <p data-i18n="mcfCopy2"></p>
-            </div>
-            <div class="mcf-bento">
-              <div class="mcf-card">
-                <h4 class="card-title" data-i18n="mcfBox1Title"></h4>
-                <p data-i18n="mcfBox1Body"></p>
-              </div>
-              <div class="mcf-card">
-                <h4 class="card-title" data-i18n="mcfBox2Title"></h4>
-                <p data-i18n="mcfBox2Body"></p>
-              </div>
-              <div class="mcf-card">
-                <h4 class="card-title" data-i18n="mcfBox3Title"></h4>
-                <p data-i18n="mcfBox3Body"></p>
+            <div class="progression-rail">
+              <div class="role-step">
+                <div class="exp-paragraphs">
+                  <p data-i18n="mcfCopy1"></p>
+                  <p data-i18n="mcfCopy2"></p>
+                </div>
+                <div class="mcf-bento">
+                  <div class="mcf-card">
+                    <h4 class="card-title" data-i18n="mcfBox1Title"></h4>
+                    <p data-i18n="mcfBox1Body"></p>
+                  </div>
+                  <div class="mcf-card">
+                    <h4 class="card-title" data-i18n="mcfBox2Title"></h4>
+                    <p data-i18n="mcfBox2Body"></p>
+                  </div>
+                  <div class="mcf-card">
+                    <h4 class="card-title" data-i18n="mcfBox3Title"></h4>
+                    <p data-i18n="mcfBox3Body"></p>
+                  </div>
+                </div>
               </div>
             </div>
           </article>
@@ -940,6 +945,14 @@
         document.title = d.pageTitle;
         document.querySelector('meta[name="description"]')?.setAttribute("content", d.metaDescription);
 
+        const noBreakTail = (text, langCode) => {
+          const ptWords = "(?:e|o|a|os|as|um|uma|uns|umas|de|da|do|das|dos|em|no|na|nos|nas|por|pra|pro|ao|aos|à|às|ou|que|se)";
+          const enWords = "(?:a|an|the|and|or|of|in|on|at|to|for|by|as|but|nor)";
+          const pattern = langCode === "en" ? enWords : ptWords;
+          const reTail = new RegExp(`(^|[\\s–—·(])(${pattern})\\s+(?=\\S)`, "giu");
+          return String(text).replace(reTail, (_, prefix, word) => `${prefix}${word}\u00A0`);
+        };
+
         document.querySelectorAll("[data-i18n]").forEach((el) => {
           const k = el.dataset.i18n;
           if (!(k in d)) return;
@@ -947,16 +960,17 @@
             const val = d[k];
             const idx = val.indexOf(" & ");
             if (idx !== -1) {
-              const before = val.slice(0, idx);
-              const after = val.slice(idx + 1);
+              const before = noBreakTail(val.slice(0, idx), currentLang);
+              const after = noBreakTail(val.slice(idx + 1), currentLang);
               const span = document.createElement("span");
               span.className = "nowrap-phrase";
               span.textContent = after;
-              el.replaceChildren(before + " ", span);
+              el.replaceChildren(before + "\u00A0", span);
               return;
             }
           }
-          el.textContent = d[k];
+          const isLongProse = el.closest(".exp-paragraphs") !== null;
+          el.textContent = isLongProse ? d[k] : noBreakTail(d[k], currentLang);
         });
 
         document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
