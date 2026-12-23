@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flávia Pouillies — Design Estratégico, Branding &amp; Produtos Digitais</title>
+  <meta
+    name="description"
+    content="Currículo executivo em sujeito oculto com estética editorial clara, bento grids, trilhos de progressão e otimização ATS."
+  />
+  <link rel="canonical" href="https://exemplo.org/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://exemplo.org/" />
+  <meta property="og:title" content="Flávia Pouillies — Design Estratégico, Branding &amp; Produtos Digitais" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Flávia Pouillies — Design Estratégico, Branding &amp; Produtos Digitais" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2232%22%20fill%3D%22%239b72cf%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2254%22%20text-anchor%3D%22middle%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2260%22%20font-weight%3D%22600%22%20fill%3D%22%23ffffff%22%3Ef%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json" id="personJsonLd">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Flávia Pouillies",
+      "jobTitle": "Head of Design e Estrategista de Design",
+      "email": "mailto:flarpoui@gmail.com",
+      "url": "https://exemplo.org/",
+      "sameAs": ["https://www.linkedin.com/in/flarpoui", "https://www.instagram.com/poui.design/"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "knowsAbout": [
+        "Design Estratégico",
+        "Branding",
+        "Produtos Digitais",
+        "DesignOps",
+        "Design Systems",
+        "UX Research",
+      ]
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --bg-subtle: #f5f5f7;
+      --ink-primary: #1d1d1f;
+      --ink-secondary: #515154;
+      --ink-muted: #6e6e73;
+      --border-hairline: #d2d2d7;
+      --rail-color: #d2d2d7;
+      --accent-link: #0066cc;
+      --accent-action: #0071e3;
+      --hero-bg: #000000;
+      --hero-title: #f5f5f7;
+      --hero-sub: #c4c8d4;
+      --radius-card: 24px;
+      --radius-svg: 18px;
+      --max-w: 1180px;
+      --section-pad-y: clamp(64px, 7vw, 112px);
+      --section-pad-x: clamp(16px, 2vw, 28px);
+      --heading-margin-bottom: clamp(26px, 3vw, 44px);
+      --grid-gap: clamp(20px, 2.6vw, 36px);
+      --card-pad: clamp(24px, 3.2vw, 44px);
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-sans);
+      color: var(--ink-primary);
+      background: var(--bg-white);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background: var(--bg-white);
+      color: var(--ink-primary);
+      font-size: 17px;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: saturate(180%) blur(16px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .top-bar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 12px var(--section-pad-x);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-mark {
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--ink-primary);
+      text-decoration: none;
+    }
+
+    .top-bar-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 2px;
+      background: var(--bg-subtle);
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-secondary);
+      font: 500 0.78rem/1.2 var(--font-sans);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--bg-white);
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .top-contact-link, .print-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font: 500 0.82rem/1.2 var(--font-sans);
+      padding: 8px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .top-contact-link {
+      background: var(--accent-action);
+      border: 1px solid var(--accent-action);
+      color: var(--bg-white);
+    }
+    .top-contact-link:hover { filter: brightness(0.95); }
+    section[id] { scroll-margin-top: 76px; }
+
+    .print-btn {
+      background: transparent;
+      border: 1px solid var(--accent-action);
+      color: var(--accent-action);
+    }
+
+    .print-btn:hover { background: var(--bg-subtle); }
+
+    :is(.lang-btn, .print-btn, .top-contact-link, .contact-link):focus-visible {
+      outline: 2px solid var(--accent-action);
+      outline-offset: 2px;
+    }
+
+    .hero-stage {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      background: #0e0e30;
+      min-height: 68svh;
+      display: grid;
+      place-items: center;
+      padding: clamp(84px, 10vw, 136px) var(--section-pad-x);
+      text-align: center;
+    }
+
+    .hero-stage.no-gl {
+      background:
+        radial-gradient(ellipse 72% 58% at 50% 24%, rgba(53, 36, 232, 0.45) 0%, rgba(14, 14, 48, 0.85) 60%, #070718 100%),
+        #0e0e30;
+    }
+
+    .hero-stage::before {
+      content: "";
+      position: absolute;
+      inset: -12%;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 22% 30%, rgba(0, 113, 227, 0.22) 0%, transparent 46%),
+        radial-gradient(circle at 78% 68%, rgba(110, 136, 198, 0.18) 0%, transparent 50%),
+        repeating-linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.025) 0px,
+          rgba(255, 255, 255, 0.025) 1px,
+          transparent 1px,
+          transparent 72px
+        );
+    }
+
+    .hero-stage > canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      display: block;
+    }
+
+    .hero-inner { position: relative; z-index: 1; max-width: 860px; }
+
+    .hero-title {
+      font-size: clamp(46px, 6vw, 92px);
+      font-weight: 600;
+      letter-spacing: -0.032em;
+      line-height: 1.03;
+      color: #ffffff;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 0 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-subtitle {
+      margin-top: clamp(28px, 3.2vw, 40px);
+      font-size: clamp(19px, 2.2vw, 27px);
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      color: var(--hero-sub);
+      text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    section.band { padding: var(--section-pad-y) var(--section-pad-x); }
+    section.band.white { background: var(--bg-white); }
+    section.band.subtle { background: var(--bg-subtle); }
+
+    .container { max-width: var(--max-w); margin: 0 auto; }
+
+    .section-heading {
+      font-size: clamp(30px, 3.8vw, 46px);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.12;
+      margin-bottom: var(--heading-margin-bottom);
+    }
+
+    .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--grid-gap); }
+
+    .bento-card, .company-block {
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-card);
+      padding: var(--card-pad);
+    }
+
+    .bento-card { background: var(--bg-subtle); }
+    section.band.subtle .bento-card, .company-block { background: var(--bg-white); }
+
+    .span-7 { grid-column: span 7; }
+    .span-5 { grid-column: span 5; }
+    @media (max-width: 900px) { .span-7, .span-5 { grid-column: span 12; } }
+
+    .card-title { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.015em; margin-bottom: 10px; }
+
+    .company-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .company-identity { display: flex; align-items: flex-start; gap: 16px; min-width: 0; }
+    .company-identity > div { display: flex; flex-direction: column; align-items: flex-start; text-align: left; }
+    .company-heading .card-title { margin-bottom: 2px; text-align: left; }
+
+    .company-mark {
+      width: 40px;
+      height: 40px;
+      flex: 0 0 40px;
+      border-radius: 12px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      color: var(--ink-primary);
+      display: grid;
+      place-items: center;
+    }
+
+    .company-mark svg { width: 20px; height: 20px; display: block; }
+    .company-mark img.inst-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 11px;
+      display: block;
+    }
+    .company-heading .meta-line { margin-bottom: 0; text-align: right; }
+
+    .experience-stack { display: grid; gap: clamp(28px, 3.6vw, 48px); }
+    .exp-paragraphs { display: grid; gap: 14px; color: var(--ink-secondary); }
+    .exp-paragraphs p { font-size: 17px; line-height: 1.68; color: var(--ink-secondary); }
+    .meta-line { font-size: 12px; color: var(--ink-muted); margin-bottom: 14px; }
+    .lead-copy { font-size: 17px; line-height: 1.68; color: var(--ink-secondary); }
+
+    ul.clean-list { list-style: none; display: grid; gap: 12px; color: var(--ink-secondary); }
+    ul.clean-list li::before { content: "— "; color: var(--ink-muted); }
+
+    .chip-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .chip {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      background: var(--bg-white);
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 8px 14px;
+    }
+    section.band.subtle .chip { background: var(--bg-subtle); }
+
+    .progression-rail {
+      position: relative;
+      padding-left: 36px;
+      display: grid;
+      gap: 32px;
+      margin-top: 8px;
+    }
+
+    .progression-rail::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 10px;
+      bottom: 10px;
+      width: 1px;
+      background: var(--rail-color);
+    }
+
+    .role-step { position: relative; }
+    .role-step::before {
+      content: "";
+      position: absolute;
+      left: -33px;
+      top: 9px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--ink-primary);
+    }
+
+    .inner-bento { margin-top: 20px; display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; }
+    .inner-tile {
+      grid-column: span 6;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 18px;
+      padding: 22px 24px;
+    }
+    @media (max-width: 760px) { .inner-tile { grid-column: span 12; } }
+
+    .mcf-bento {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 860px) { .mcf-bento { grid-template-columns: 1fr; } }
+    .mcf-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 18px;
+      padding: 22px 24px;
+    }
+    .mcf-card .card-title { font-size: 1rem; margin-bottom: 10px; }
+    .mcf-card p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--ink-secondary);
+      font-weight: 400;
+    }
+
+    .editorial-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-top: 24px;
+      border-radius: var(--radius-svg);
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-white);
+      font-family: var(--font-sans);
+    }
+
+    .edu-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.96rem; }
+    .edu-table th, .edu-table td { padding: 14px 12px; border-bottom: 1px solid var(--border-hairline); text-align: left; }
+    .edu-table td:nth-child(3), .edu-table th:nth-child(3) { white-space: nowrap; }
+    .edu-table th { font-size: 12px; font-weight: 600; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .edu-table tr:last-child td { border-bottom: 0; }
+    .edu-cell { display: flex; align-items: center; gap: 12px; }
+
+    .contact-row { display: flex; flex-wrap: wrap; gap: 18px 36px; align-items: center; margin-top: 20px; }
+    .contact-link {
+      color: var(--accent-link);
+      font-size: 17px;
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent-link);
+      padding-bottom: 2px;
+    }
+
+    .site-footer {
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--border-hairline);
+      padding: 28px var(--section-pad-x);
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .reveal-ready .reveal-item:not(.is-visible) { opacity: 0; transform: translateY(12px); }
+    .reveal-item { transition: opacity 0.5s ease, transform 0.5s ease; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal-item, .reveal-ready .reveal-item:not(.is-visible) { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .hero-stage::before { transform: none !important; }
+    }
+
+    @media print {
+      @page { size: A4 portrait; margin: 13mm; }
+      .top-bar, .hero-stage > canvas, .hero-stage::before { display: none !important; }
+      .hero-stage { min-height: auto; background: var(--bg-white) !important; padding: 12px 0 18px; text-align: left; }
+      .hero-title, .hero-subtitle { color: var(--ink-primary) !important; text-shadow: none !important; }
+      section.band { padding: 20px 0; }
+      .bento-card, .company-block, .inner-tile, .edu-table tr { break-inside: avoid; }
+      h1, h2, h3, h4 { break-after: avoid; }
+      .reveal-item, .reveal-ready .reveal-item:not(.is-visible) { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a class="brand-mark" href="#topo">Flávia Pouillies</a>
+      <div class="top-bar-actions">
+        <div class="lang-switch" role="group" data-i18n-aria-label="langGroupLabel">
+          <button type="button" class="lang-btn" data-lang="pt-BR" aria-pressed="true">PT-BR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="top-contact-link" href="#contato" data-i18n="heroCtaContact">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero-stage" id="fluxoStage" data-i18n-aria-label="heroAriaLabel">
+      <canvas id="fluxoCanvas" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <h1 class="hero-title">Flávia Pouillies</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">Design Estratégico, Branding &amp; Produtos Digitais</p>
+      </div>
+    </section>
+
+    <section class="band white" aria-labelledby="sec-resumo">
+      <div class="container">
+        <h2 class="section-heading" id="sec-resumo" data-i18n="summaryHeading">Resumo e competências</h2>
+        <div class="bento-grid">
+          <article class="bento-card span-7">
+            <h3 class="card-title" data-i18n="summaryTitle">Síntese profissional</h3>
+            <p class="lead-copy" data-i18n="summaryCopy"></p>
+          </article>
+          <article class="bento-card span-5">
+            <h3 class="card-title" data-i18n="skillsTitle">Competências-chave</h3>
+            <div class="chip-row" id="skillsRow"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band subtle" aria-labelledby="sec-experiencia">
+      <div class="container">
+        <h2 class="section-heading" id="sec-experiencia" data-i18n="expHeading">Experiência profissional</h2>
+
+        <div class="experience-stack">
+          <article class="company-block" id="exp-mcf">
+            <div class="company-heading">
+              <div class="company-identity">
+                <span class="company-mark" aria-hidden="true"><img class="inst-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQMD1g0Iq6o_DIqBr_Yfr2aIqiUVDGYz1hbMCiMNyv7otkpSSShT0ZMEU&s=10" alt="Emblema MCF Consultoria" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" /></span>
+                <div>
+                  <h3 class="card-title">MCF Consultoria</h3>
+                  <p class="meta-line" style="margin-bottom:0" data-i18n="mcfRole"></p>
+                </div>
+              </div>
+              <p class="meta-line" data-i18n="mcfMeta"></p>
+            </div>
+
+            <div class="exp-paragraphs">
+              <p data-i18n="mcfCopy1"></p>
+              <p data-i18n="mcfCopy2"></p>
+            </div>
+            <div class="mcf-bento">
+              <div class="mcf-card">
+                <h4 class="card-title" data-i18n="mcfBox1Title"></h4>
+                <p data-i18n="mcfBox1Body"></p>
+              </div>
+              <div class="mcf-card">
+                <h4 class="card-title" data-i18n="mcfBox2Title"></h4>
+                <p data-i18n="mcfBox2Body"></p>
+              </div>
+              <div class="mcf-card">
+                <h4 class="card-title" data-i18n="mcfBox3Title"></h4>
+                <p data-i18n="mcfBox3Body"></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="company-block" id="exp-biologix">
+            <div class="company-heading">
+              <div class="company-identity">
+                <span class="company-mark" aria-hidden="true"><img class="inst-img" src="https://play-lh.googleusercontent.com/PUBt8_CY6Y_kp1kAObphpRnI85HXKS-OeFwDFUiI4WxDzOwQ7QDg0NVfBdKbuHBmCuzPaQNnvROfkQFGfE0Wjg=w240-h480-rw" alt="Emblema Biologix" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" /></span>
+                <div>
+                  <h3 class="card-title">Biologix</h3>
+                  <p class="meta-line" style="margin-bottom:0" data-i18n="bioSubtitle"></p>
+                </div>
+              </div>
+              <p class="meta-line" data-i18n="bioMeta"></p>
+            </div>
+
+            <div class="progression-rail">
+              <div class="role-step">
+                <h4 class="card-title">Head of Design</h4>
+                <p class="meta-line" data-i18n="bioHeadPeriod"></p>
+                <div class="exp-paragraphs">
+                  <p data-i18n="bioHeadCopy1"></p>
+                  <p data-i18n="bioHeadCopy2"></p>
+                </div>
+                <div class="inner-bento">
+                  <div class="inner-tile">
+                    <h5 class="card-title" style="font-size:1rem" data-i18n="bioTile1Title"></h5>
+                    <p class="lead-copy" style="font-size:0.94rem" data-i18n="bioTile1Copy"></p>
+                  </div>
+                  <div class="inner-tile">
+                    <h5 class="card-title" style="font-size:1rem" data-i18n="bioTile2Title"></h5>
+                    <p class="lead-copy" style="font-size:0.94rem" data-i18n="bioTile2Copy"></p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="role-step">
+                <h4 class="card-title">Product Designer</h4>
+                <p class="meta-line" data-i18n="bioPdPeriod"></p>
+                <div class="exp-paragraphs">
+                  <p data-i18n="bioPdCopy1"></p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="company-block" id="exp-afya">
+            <div class="company-heading">
+              <div class="company-identity">
+                <span class="company-mark" aria-hidden="true"><img class="inst-img" src="https://play-lh.googleusercontent.com/XzGGJka6QubRZXPAuZzDWCtjSAxO1QXiv_0iuKWcgcf4ysJwBscMIanLdjpFkKHfBdW89yfSAGI73CRjb32FaQ=w240-h480-rw" alt="Emblema Afya" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" /></span>
+                <div>
+                  <h3 class="card-title">Afya</h3>
+                  <p class="meta-line" style="margin-bottom:0" data-i18n="afyaSubtitle"></p>
+                </div>
+              </div>
+              <p class="meta-line" data-i18n="afyaMeta"></p>
+            </div>
+
+            <div class="progression-rail">
+              <div class="role-step">
+                <h4 class="card-title">UI/UX Designer</h4>
+                <p class="meta-line" data-i18n="afyaUiPeriod"></p>
+                <div class="exp-paragraphs"><p data-i18n="afyaUiCopy1"></p></div>
+              </div>
+              <div class="role-step">
+                <h4 class="card-title">Art Director</h4>
+                <p class="meta-line" data-i18n="afyaArtPeriod"></p>
+                <div class="exp-paragraphs"><p data-i18n="afyaArtCopy1"></p></div>
+              </div>
+              <div class="role-step">
+                <h4 class="card-title">Motion Designer</h4>
+                <p class="meta-line" data-i18n="afyaMotionPeriod"></p>
+                <div class="exp-paragraphs"><p data-i18n="afyaMotionCopy1"></p></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band white" aria-labelledby="sec-formacao">
+      <div class="container">
+        <h2 class="section-heading" id="sec-formacao" data-i18n="eduHeading">Formação e qualificações</h2>
+        <div class="bento-grid">
+          <article class="bento-card span-7">
+            <h3 class="card-title" data-i18n="eduCardTitle">Formação acadêmica</h3>
+            <table class="edu-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="eduColProgram"></th>
+                  <th scope="col" data-i18n="eduColInst"></th>
+                  <th scope="col" data-i18n="eduColPeriod"></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div class="edu-cell"><span class="company-mark" aria-hidden="true"><img class="inst-img" src="https://www.faap.br/wp-content/uploads/2024/08/Originais_FAAP_PRINCIPAL_2.jpg" alt="Emblema FAAP" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" /></span><strong data-i18n="edu1Title"></strong></div></td>
+                  <td>FAAP</td>
+                  <td data-i18n="edu1Meta"></td>
+                </tr>
+                <tr>
+                  <td><div class="edu-cell"><span class="company-mark" aria-hidden="true"><img class="inst-img" src="https://www.faap.br/wp-content/uploads/2024/08/Originais_FAAP_PRINCIPAL_2.jpg" alt="Emblema FAAP" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" /></span><strong data-i18n="edu2Title"></strong></div></td>
+                  <td>FAAP</td>
+                  <td data-i18n="edu2Meta"></td>
+                </tr>
+                <tr>
+                  <td><div class="edu-cell"><span class="company-mark" aria-hidden="true"><img class="inst-img" src="https://www5.pucsp.br/midias_sociais/opengraph/avatar-opengraph-png24.png" alt="Emblema PUC-SP" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" /></span><strong data-i18n="edu3Title"></strong></div></td>
+                  <td>PUC-SP</td>
+                  <td data-i18n="edu3Meta"></td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="bento-card span-5">
+            <h3 class="card-title" data-i18n="certCardTitle">Certificações e idiomas</h3>
+            <ul class="clean-list">
+              <li data-i18n="cert1"></li>
+              <li data-i18n="cert2"></li>
+              <li data-i18n="cert3"></li>
+              <li data-i18n="cert4"></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band subtle" id="contato" aria-labelledby="sec-contato">
+      <div class="container">
+        <h2 class="section-heading" id="sec-contato" data-i18n="contactHeading">Contato</h2>
+        <div class="bento-card">
+          <p class="lead-copy" data-i18n="contactCopy"></p>
+          <div class="contact-row">
+            <a class="contact-link" href="mailto:flarpoui@gmail.com">flarpoui@gmail.com</a>
+            <a class="contact-link" href="https://www.linkedin.com/in/flarpoui" target="_blank" rel="noopener noreferrer">linkedin.com/in/flarpoui</a>
+            <a class="contact-link" href="https://www.instagram.com/poui.design/" target="_blank" rel="noopener noreferrer">@poui.design</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-i18n="footerCopy"></footer>
+
+  <script>
+    (() => {
+      const I18N = {
+        "pt-BR": {
+          pageTitle: "Flávia Pouillies — Design Estratégico, Branding & Produtos Digitais",
+          metaDescription: "Currículo executivo em sujeito oculto com estética editorial clara, bento grids, trilhos de progressão e otimização ATS.",
+          jobTitle: "Head of Design e Estrategista de Design",
+          skills: ["Design Estratégico", "Liderança de Design", "Product Design", "Branding & Narrativa", "DesignOps", "Design Systems", "UX Research"],
+          langGroupLabel: "Idioma do currículo",
+          heroAriaLabel: "Apresentação executiva",
+          heroSubtitle: "Design Estratégico, Branding & Produtos Digitais",
+          heroCtaContact: "Contato",
+          summaryHeading: "Resumo e competências",
+          summaryTitle: "Síntese profissional",
+          summaryCopy: "Mais de 10 anos de atuação em Design Estratégico, Branding e Produtos Digitais, articulando visão de negócio, arquitetura de marca, design systems e governança de DesignOps. Liderança de equipes multidisciplinares e evolução contínua de rituais operacionais.",
+          skillsTitle: "Competências-chave",
+          expHeading: "Experiência profissional",
+          mcfRole: "Creative Advisor",
+          mcfMeta: "jun/2026 – atual · São Paulo, Brasil",
+          mcfCopy1: "Direção criativa e posicionamento estratégico com foco em THE GLO HAUS, integrando narrativa sensorial, identidade visual e jornadas digitais com leitura executiva clara.",
+          mcfCopy2: "Definição de arquitetura de marca, embalagem, materiais impressos e diretrizes de comunicação com consistência de ponta a ponta, conectando pontos de contato físicos e digitais e garantindo coerência em cada entrega.",
+          mcfSvgAria: "Diagrama editorial de arquitetura de marca e pontos de contato",
+          mcfBox1Title: "Posicionamento & Narrativa",
+          mcfBox1Body: "Identidade verbal, visual e sensorial, com tom de voz, manifesto e direção alinhados ao território da marca.",
+          mcfBox2Title: "Ecossistema de Marca",
+          mcfBox2Body: "Direção de arte e campanhas, com embalagens, impressos e guias com consistência ponta a ponta.",
+          mcfBox3Title: "Jornadas Digitais",
+          mcfBox3Body: "Arquitetura web e usabilidade, com fluxos, hierarquia e conversão integrados à experiência física.",
+          bioSubtitle: "Liderança de Design, DesignOps e Produtos Digitais",
+          bioMeta: "out/2018 – out/2025 (7 anos e 1 mês) · São Paulo, Brasil",
+          bioHeadPeriod: "fev/2021 – out/2025",
+          bioHeadCopy1: "Condução estratégica de produto, marca e experiência digital com governança de design systems e previsibilidade de entregas, estruturando do zero toda a operação e os processos de design, incluindo DesignOps, governança, rituais, documentação e mentoria contínua.",
+          bioHeadCopy2: "Criação da área de design do zero e atuação como uma das responsáveis pela cultura de produto da empresa, integrando produto, engenharia, marketing e liderança executiva para garantir coerência sistêmica, qualidade de execução e ritmo sustentável de evolução.",
+          bioTile1Title: "Composição da equipe",
+          bioTile1Copy: "Formação e gestão de equipe multidisciplinar de 9 pessoas, reunindo Designers gráficos, Branding, Designers de produto, UX Writer e UX Researcher.",
+          bioTile2Title: "Processos e DesignOps",
+          bioTile2Copy: "Criação dos processos de design, fluxos de revisão de componentes, governança e rituais operacionais.",
+          bioPdPeriod: "out/2018 – fev/2021",
+          bioPdCopy1: "Desenho de fluxos, jornadas e interfaces escaláveis alinhadas a requisitos técnicos e metas de negócio, com padronização de componentes, prototipação e apoio à evolução contínua da experiência digital em colaboração direta com engenharia.",
+          afyaSubtitle: "Produtos Digitais, Direção de Arte e Motion graphics",
+          afyaMeta: "nov/2015 – out/2018 (3 anos) · São Paulo, Brasil",
+          afyaUiPeriod: "nov/2017 – out/2018", afyaUiCopy1: "Arquitetura de informação, sistemas de componentes e refinamento de interfaces digitais voltadas à clareza de uso, acessibilidade e consistência entre produtos. Atuação próxima com equipes multidisciplinares para traduzir requisitos educacionais em experiências fluidas e escaláveis.",
+          afyaArtPeriod: "jul/2016 – nov/2017", afyaArtCopy1: "Direção de arte, tipografia e campanhas com consistência visual multiplataforma, articulando identidade editorial, peças institucionais e comunicação de marca. Desdobramento de conceitos criativos para diferentes formatos sem perda de unidade estética.",
+          afyaMotionPeriod: "nov/2015 – jul/2016", afyaMotionCopy1: "Produção de narrativas animadas e integração de movimento à identidade de marca para reforçar reconhecimento, hierarquia e ritmo visual. Criação de vinhetas, peças dinâmicas e transições alinhadas ao tom editorial da empresa.",
+          eduHeading: "Formação e qualificações", eduCardTitle: "Formação acadêmica",
+          eduColProgram: "Formação", eduColInst: "Instituição", eduColPeriod: "Período",
+          edu1Title: "MBA em Branding", edu1Meta: "out/2025 – dez/2026",
+          edu2Title: "Pós-graduação em Gestão Estratégica do Design", edu2Meta: "mar/2024 – jun/2025",
+          edu3Title: "Bacharelado em Comunicação e Multimeios", edu3Meta: "2012 – 2015",
+          certCardTitle: "Certificações e idiomas",
+          cert1: "UX Design, Advanced UI Design e Creative Relearning",
+          cert2: "Gestão de Design Systems e Governança de Produto",
+          cert3: "Estratégia de Marca e Arquitetura de Ecossistemas Digitais",
+          cert4: "Português (nativo/bilíngue), Inglês (profissional pleno), Espanhol (limitado) e Francês (elementar)",
+          contactHeading: "Contato",
+          contactCopy: "Disponível para conversas executivas, consultoria estratégica e projetos de marca ou produto.",
+          footerCopy: "2026 Flávia Pouillies · Todos os direitos reservados"
+        },
+        en: {
+          pageTitle: "Flávia Pouillies — Strategic Design, Branding & Digital Products",
+          metaDescription: "Executive CV written with concise impact statements, editorial layout, bento grids, progression rails, and ATS optimization.",
+          jobTitle: "Head of Design and Design Strategist",
+          skills: ["Strategic Design", "Design Leadership", "Product Design", "Branding & Narrative", "DesignOps", "Design Systems", "UX Research"],
+          langGroupLabel: "Resume language",
+          heroAriaLabel: "Executive introduction",
+          heroSubtitle: "Strategic Design, Branding & Digital Products",
+          heroCtaContact: "Contact",
+          summaryHeading: "Summary & skills",
+          summaryTitle: "Professional summary",
+          summaryCopy: "Over 10 years of experience in Strategic Design, Branding, and Digital Products, connecting business strategy, brand architecture, design systems, and DesignOps governance. Multidisciplinary leadership and continuous ritual evolution.",
+          skillsTitle: "Core competencies",
+          expHeading: "Professional experience",
+          mcfRole: "Creative Advisor",
+          mcfMeta: "Jun/2026 – present · São Paulo, Brazil",
+          mcfCopy1: "Creative direction and strategic positioning for THE GLO HAUS, uniting sensory storytelling, visual identity, and digital journeys with clear executive presence.",
+          mcfCopy2: "Brand architecture, packaging, print collateral, and communication guidelines with end-to-end consistency across physical and digital touchpoints, ensuring cohesion across every deliverable.",
+          mcfSvgAria: "Editorial diagram of brand architecture and touchpoints",
+          mcfBox1Title: "Positioning & Narrative",
+          mcfBox1Body: "Verbal, visual and sensory identity, with voice, manifesto and creative direction anchored in brand territory.",
+          mcfBox2Title: "Brand Ecosystem",
+          mcfBox2Body: "Art direction and campaigns, with packaging, print and guidelines with end-to-end consistency.",
+          mcfBox3Title: "Digital Journeys",
+          mcfBox3Body: "Web architecture and usability, with flows, hierarchy and conversion aligned with physical touchpoints.",
+          bioSubtitle: "Design Leadership, DesignOps & Digital Products",
+          bioMeta: "Oct/2018 – Oct/2025 (7 yrs, 1 mo) · São Paulo, Brazil",
+          bioHeadPeriod: "Feb/2021 – Oct/2025",
+          bioHeadCopy1: "Strategic leadership across product, brand, and digital experience with design system governance, building the design operation and processes from scratch—including DesignOps, governance, rituals, documentation, and ongoing mentorship.",
+          bioHeadCopy2: "Created the design function from scratch and helped shape the company's product culture, aligning product, engineering, marketing, and executive leadership to sustain systemic coherence, craft quality, and predictable delivery.",
+          bioTile1Title: "Team composition",
+          bioTile1Copy: "Formação e gestão de equipe multidisciplinar de 9 pessoas, reunindo Designers gráficos, Branding, Designers de produto, UX Writer e UX Researcher.",
+          bioTile2Title: "Processes & DesignOps",
+          bioTile2Copy: "Created design processes, component review workflows, governance, and operational rituals.",
+          bioPdPeriod: "Oct/2018 – Feb/2021",
+          bioPdCopy1: "Designed scalable flows, journeys, and interfaces aligned with technical requirements and business goals, standardizing components and prototyping to support ongoing digital experience evolution alongside engineering.",
+          afyaSubtitle: "Digital Products, Art Direction & Motion",
+          afyaMeta: "Nov/2015 – Oct/2018 (3 yrs) · São Paulo, Brazil",
+          afyaUiPeriod: "Nov/2017 – Oct/2018", afyaUiCopy1: "Information architecture, component systems, and digital interface refinement focused on usability, clarity, and cross-product consistency. Partnered closely with multidisciplinary teams to translate learning needs into scalable digital experiences.",
+          afyaArtPeriod: "Jul/2016 – Nov/2017", afyaArtCopy1: "Art direction, typography, and multiplatform campaigns with visual consistency, connecting editorial identity, institutional assets, and brand communication across formats without losing visual cohesion.",
+          afyaMotionPeriod: "Nov/2015 – Jul/2016", afyaMotionCopy1: "Animated storytelling and motion integration into brand identity to strengthen recognition, hierarchy, and visual pacing. Produced motion bumpers, dynamic assets, and transitions aligned with the brand's editorial voice.",
+          eduHeading: "Education & qualifications", eduCardTitle: "Academic background",
+          eduColProgram: "Program", eduColInst: "Institution", eduColPeriod: "Period",
+          edu1Title: "MBA in Branding", edu1Meta: "Oct/2025 – Dec/2026",
+          edu2Title: "Postgraduate Certificate in Strategic Design Management", edu2Meta: "Mar/2024 – Jun/2025",
+          edu3Title: "B.A. in Communication & Multimedia", edu3Meta: "2012 – 2015",
+          certCardTitle: "Certifications & languages",
+          cert1: "UX Design, Advanced UI Design & Creative Relearning",
+          cert2: "Design Systems Governance & Product Operations",
+          cert3: "Brand Strategy & Digital Ecosystem Architecture",
+          cert4: "Portuguese (native/bilingual), English (full professional), Spanish (limited), French (elementary)",
+          contactHeading: "Contact",
+          contactCopy: "Available for executive conversations, strategic advisory, and brand or product initiatives.",
+          footerCopy: "2026 Flávia Pouillies · All rights reserved"
+        }
+      };
+
+      const baseJsonLd = {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Flávia Pouillies",
+        "jobTitle": "Head of Design e Estrategista de Design",
+        "email": "mailto:flarpoui@gmail.com",
+        "url": "https://exemplo.org/",
+        "sameAs": ["https://www.linkedin.com/in/flarpoui", "https://www.instagram.com/poui.design/"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
+        "knowsAbout": []
+      };
+
+      let currentLang = "pt-BR";
+      const skillsRow = document.getElementById("skillsRow");
+      const jsonLdEl = document.getElementById("personJsonLd");
+
+      function applyLanguage(lang) {
+        currentLang = I18N[lang] ? lang : "pt-BR";
+        const d = I18N[currentLang];
+        document.documentElement.lang = currentLang;
+        document.title = d.pageTitle;
+        document.querySelector('meta[name="description"]')?.setAttribute("content", d.metaDescription);
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const k = el.dataset.i18n;
+          if (k in d) el.textContent = d[k];
+        });
+
+        document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
+          const k = el.dataset.i18nAriaLabel;
+          if (k in d) el.setAttribute("aria-label", d[k]);
+        });
+
+        skillsRow.replaceChildren(...d.skills.map((label) => {
+          const chip = document.createElement("span");
+          chip.className = "chip";
+          chip.textContent = label;
+          return chip;
+        }));
+
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.lang === currentLang));
+        });
+
+        if (jsonLdEl) {
+          jsonLdEl.textContent = JSON.stringify({
+            ...baseJsonLd,
+            jobTitle: d.jobTitle,
+            knowsAbout: d.skills
+          }, null, 2);
+        }
+      }
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+      });
+      applyLanguage("pt-BR");
+
+// Fluxo WebGL2 shader runner (single-file equivalent of src/lib/fluxo-shader.ts)
+      const FLUXO_COLORS = {
+        light: [0xff / 255, 0xc4 / 255, 0xb4 / 255], // #ffc4b4
+        rim:   [0xff / 255, 0x4f / 255, 0x45 / 255], // #ff4f45
+        blue:  [0x35 / 255, 0x24 / 255, 0xe8 / 255], // #3524e8
+        deep:  [0x0e / 255, 0x0e / 255, 0x30 / 255], // #0e0e30
+      };
+
+      const VERT_SRC = `#version 300 es
+void main() {
+  vec2 p = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2);
+  gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0);
+}`;
+
+      const FRAG_SRC = `#version 300 es
+precision highp float;
+uniform vec2 u_res;
+uniform float u_time;
+uniform vec2 u_mouse;
+uniform float u_hover;
+uniform vec3 u_light;  // plano claro
+uniform vec3 u_rim;    // borda acesa
+uniform vec3 u_blue;   // fitas
+uniform vec3 u_deep;   // fundo
+out vec4 o;
+
+float hash(vec2 p) {
+  p = fract(p * vec2(123.34, 456.21));
+  p += dot(p, p + 45.32);
+  return fract(p.x * p.y);
+}
+float noise(vec2 p) {
+  vec2 i = floor(p), f = fract(p);
+  vec2 u = f * f * (3.0 - 2.0 * f);
+  return mix(mix(hash(i), hash(i + vec2(1, 0)), u.x), mix(hash(i + vec2(0, 1)), hash(i + vec2(1, 1)), u.x), u.y);
+}
+float fbm3(vec2 p) {
+  float v = 0.0, a = 0.5;
+  for (int i = 0; i < 3; i++) { v += a * noise(p); p = mat2(1.6, 1.2, -1.2, 1.6) * p + 3.1; a *= 0.5; }
+  return v / 0.875;
+}
+
+void main() {
+  float asp = u_res.x / u_res.y;
+  vec2 p = (gl_FragCoord.xy - 0.5 * u_res) / u_res.y;
+  vec2 m = (u_mouse - 0.5) * vec2(asp, 1.0);
+  float t = u_time * 0.07;
+
+  // a tinta escorre na diagonal: gira e estica o espaço
+  vec2 s = mat2(0.8, -0.6, 0.6, 0.8) * p * (asp > 1.0 ? 0.85 : 1.15);
+  s.y *= 1.8;
+
+  vec2 q = vec2(fbm3(s + vec2(0.0, t)), fbm3(s + vec2(5.2, -t * 0.8)));
+  vec2 dm = p - m;
+  q += 0.9 * u_hover * exp(-dot(dm, dm) * 7.0) * vec2(-dm.y, dm.x);   // redemoinho no ponteiro
+  vec2 r = vec2(fbm3(s + 4.2 * q + vec2(1.7, 9.2) + t * 1.3), fbm3(s + 4.2 * q + vec2(8.3, 2.8) - t * 1.1));
+  float f = fbm3(s + 3.6 * r + t * 0.5);
+
+  // atrás do texto (centro do palco) a tinta puxa para as fitas escuras; o plano claro fica para as bordas
+  vec2 tb = p / vec2(0.36 * max(asp, 1.0), asp > 1.0 ? 0.3 : 0.42);
+  float behind = exp(-dot(tb, tb));
+  f -= (asp > 1.0 ? 0.2 : 0.12) * behind;
+  // estrias: linhas finas que seguem o fluxo e se juntam onde a tinta estica
+  float streak = sin(length(r) * 150.0 + f * 40.0);
+  f += 0.014 * streak * smoothstep(0.32, 0.52, f) * smoothstep(0.64, 0.54, f);
+
+  // rampa: fundo → fitas → borda acesa → plano claro
+  vec3 deep = u_deep * 0.75;
+  float band = smoothstep(0.34, 0.52, f);
+  float lit = smoothstep(0.588, 0.605, f);
+  float rim = exp(-pow((f - 0.576) / 0.022, 2.0));
+  vec3 col = mix(deep, u_blue, band * (0.45 + 0.55 * smoothstep(0.42, 0.55, f)));
+  col += mix(u_blue, u_light, 0.45) * 0.45 * pow(clamp(length(r - 0.5) * 2.2 - 0.4, 0.0, 1.0), 3.0) * band;  // brilho nas fitas
+  col = mix(col, u_rim, clamp(rim, 0.0, 1.0) * 0.95);
+  col = mix(col, u_light, lit);
+  // se o plano claro chegar ao texto, vira meio-tom ali: o branco do título não some
+  col *= 1.0 - 0.5 * behind * max(lit, rim * 0.6);
+  o = vec4(col, 1.0);
+}`;
+
+      function createFluxoRunner(stageEl, canvasEl) {
+        const gl = canvasEl.getContext("webgl2", { antialias: false, alpha: false });
+        if (!gl) {
+          stageEl.classList.add("no-gl");
+          return { dispose() { canvasEl.remove(); } };
+        }
+
+        const compile = (type, src) => {
+          const sh = gl.createShader(type);
+          gl.shaderSource(sh, src);
+          gl.compileShader(sh);
+          if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+            gl.deleteShader(sh);
+            return null;
+          }
+          return sh;
+        };
+
+        const vs = compile(gl.VERTEX_SHADER, VERT_SRC);
+        const fs = compile(gl.FRAGMENT_SHADER, FRAG_SRC);
+        const prog = gl.createProgram();
+        if (!vs || !fs || !prog) {
+          stageEl.classList.add("no-gl");
+          return { dispose() { canvasEl.remove(); } };
+        }
+        gl.attachShader(prog, vs);
+        gl.attachShader(prog, fs);
+        gl.linkProgram(prog);
+        gl.deleteShader(vs);
+        gl.deleteShader(fs);
+        if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+          stageEl.classList.add("no-gl");
+          return { dispose() { canvasEl.remove(); } };
+        }
+
+        const vao = gl.createVertexArray();
+        gl.bindVertexArray(vao);
+        gl.useProgram(prog);
+
+        const locs = {
+          res: gl.getUniformLocation(prog, "u_res"),
+          time: gl.getUniformLocation(prog, "u_time"),
+          mouse: gl.getUniformLocation(prog, "u_mouse"),
+          hover: gl.getUniformLocation(prog, "u_hover"),
+          light: gl.getUniformLocation(prog, "u_light"),
+          rim: gl.getUniformLocation(prog, "u_rim"),
+          blue: gl.getUniformLocation(prog, "u_blue"),
+          deep: gl.getUniformLocation(prog, "u_deep"),
+        };
+
+        gl.uniform3fv(locs.light, FLUXO_COLORS.light);
+        gl.uniform3fv(locs.rim, FLUXO_COLORS.rim);
+        gl.uniform3fv(locs.blue, FLUXO_COLORS.blue);
+        gl.uniform3fv(locs.deep, FLUXO_COLORS.deep);
+
+        let mouseX = 0.5, mouseY = 0.5, targetMouseX = 0.5, targetMouseY = 0.5;
+        let hover = 0.0, targetHover = 0.0;
+        let rafId = 0, disposed = false, inView = true;
+        const startTime = performance.now();
+
+        const resize = () => {
+          const rect = stageEl.getBoundingClientRect();
+          const scale = Math.min(window.devicePixelRatio || 1, 2) * 0.75;
+          const cw = Math.max(1, Math.round(rect.width * scale));
+          const ch = Math.max(1, Math.round(rect.height * scale));
+          if (canvasEl.width !== cw || canvasEl.height !== ch) {
+            canvasEl.width = cw;
+            canvasEl.height = ch;
+            gl.viewport(0, 0, cw, ch);
+          }
+        };
+
+        const renderFrame = (timeSec) => {
+          if (disposed) return;
+          mouseX += (targetMouseX - mouseX) * 0.06;
+          mouseY += (targetMouseY - mouseY) * 0.06;
+          hover += (targetHover - hover) * 0.04;
+          gl.useProgram(prog);
+          gl.bindVertexArray(vao);
+          gl.uniform2f(locs.res, canvasEl.width, canvasEl.height);
+          gl.uniform1f(locs.time, timeSec);
+          gl.uniform2f(locs.mouse, mouseX, mouseY);
+          gl.uniform1f(locs.hover, hover);
+          gl.drawArrays(gl.TRIANGLES, 0, 3);
+        };
+
+        const onPointerMove = (e) => {
+          const rect = stageEl.getBoundingClientRect();
+          if (rect.width <= 0 || rect.height <= 0) return;
+          targetMouseX = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
+          targetMouseY = Math.min(1, Math.max(0, 1.0 - (e.clientY - rect.top) / rect.height));
+          targetHover = 1.0;
+          if (reduced) {
+            mouseX = targetMouseX;
+            mouseY = targetMouseY;
+            hover = 1.0;
+            renderFrame(18.0);
+          }
+        };
+
+        const onPointerLeave = () => {
+          targetHover = 0.0;
+          if (reduced) {
+            hover = 0.0;
+            renderFrame(18.0);
+          }
+        };
+
+        stageEl.addEventListener("pointermove", onPointerMove, { passive: true });
+        stageEl.addEventListener("pointerleave", onPointerLeave, { passive: true });
+
+        const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(() => {
+          resize();
+          if (reduced) renderFrame(18.0);
+        }) : null;
+        ro?.observe(stageEl);
+
+        const io = typeof IntersectionObserver !== "undefined" ? new IntersectionObserver((entries) => {
+          inView = entries.some((entry) => entry.isIntersecting);
+          if (inView && !reduced && !rafId && !disposed) {
+            rafId = requestAnimationFrame(tick);
+          } else if (!inView && rafId) {
+            cancelAnimationFrame(rafId);
+            rafId = 0;
+          }
+        }, { rootMargin: "100px" }) : null;
+        io?.observe(stageEl);
+
+        const tick = (now) => {
+          rafId = 0;
+          if (disposed || !inView) return;
+          renderFrame((now - startTime) * 0.001);
+          rafId = requestAnimationFrame(tick);
+        };
+
+        resize();
+        if (reduced) {
+          mouseX = 0.5; mouseY = 0.5; hover = 0.0;
+          renderFrame(18.0);
+        } else {
+          rafId = requestAnimationFrame(tick);
+        }
+
+        return {
+          dispose() {
+            disposed = true;
+            if (rafId) cancelAnimationFrame(rafId);
+            ro?.disconnect();
+            io?.disconnect();
+            stageEl.removeEventListener("pointermove", onPointerMove);
+            stageEl.removeEventListener("pointerleave", onPointerLeave);
+            const ext = gl.getExtension("WEBGL_lose_context");
+            ext?.loseContext();
+            canvasEl.remove();
+          }
+        };
+      }
+
+      const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+      const canvas = document.getElementById("fluxoCanvas");
+      const stage = document.getElementById("fluxoStage");
+      let fluxoRunner = null;
+      if (canvas && stage) {
+        fluxoRunner = createFluxoRunner(stage, canvas);
+        window.addEventListener("pagehide", () => fluxoRunner?.dispose(), { once: true });
+      }
+
+      const targets = [...document.querySelectorAll(".bento-card, .company-block, .inner-tile")];
+      targets.forEach((el) => el.classList.add("reveal-item"));
+      if (!reduced && "IntersectionObserver" in window) {
+        document.documentElement.classList.add("reveal-ready");
+        let remaining = targets.length;
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("is-visible");
+              io.unobserve(e.target);
+              remaining -= 1;
+              if (remaining <= 0) io.disconnect();
+            }
+          });
+        }, { threshold: 0.08 });
+        targets.forEach((el) => io.observe(el));
+      }
+    })();
+  </script>
+</body>
+</html>
