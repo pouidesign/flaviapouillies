@@ -277,12 +277,54 @@
     @media (max-width: 900px) { .span-7, .span-5 { grid-column: span 12; } }
 
     .edu-table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .edu-mobile-list { display: none; }
+    @media (max-width: 640px) {
+      .edu-table-wrap { display: none; }
+      .edu-mobile-list {
+        display: grid;
+        gap: 12px;
+        margin-top: 8px;
+      }
+      .edu-mobile-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 14px 16px;
+        border: 1px solid var(--border-hairline);
+        border-radius: 16px;
+        background: var(--bg-white);
+      }
+      .edu-mobile-item .company-mark {
+        width: 34px;
+        height: 34px;
+        flex: 0 0 34px;
+        margin-top: 2px;
+      }
+      .edu-mobile-body {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        min-width: 0;
+      }
+      .edu-mobile-title {
+        font-size: 0.96rem;
+        font-weight: 600;
+        color: var(--ink-primary);
+        line-height: 1.35;
+      }
+      .edu-mobile-meta {
+        font-size: 0.84rem;
+        color: var(--ink-muted);
+        line-height: 1.4;
+      }
+    }
     @media (max-width: 760px) {
       .bento-grid, .experience-stack, .mcf-bento, .inner-bento { gap: 14px; }
-      .section-heading { text-align: left; }
+      .section-heading { text-align: center; }
     }
     @media (max-width: 640px) {
       body { font-size: 16px; }
+      .section-heading { text-align: center; }
       .top-bar-inner {
         padding: 10px 16px;
         gap: 10px;
@@ -316,7 +358,7 @@
         padding-bottom: 16px;
       }
       .company-identity { width: 100%; align-items: center; gap: 12px; }
-      .company-heading .meta-line { text-align: left; width: 100%; padding-left: 52px; }
+      .company-heading .company-meta { text-align: left; width: 100%; padding-left: 0; }
       .progression-rail { padding-left: 22px; gap: 24px; }
       .progression-rail::before { left: 4px; }
       .role-step { text-align: left; }
@@ -335,20 +377,25 @@
 
     .card-title { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.015em; margin-bottom: 10px; }
 
+    .nowrap-phrase { white-space: nowrap; display: inline-block; }
+    p, li, h1, h2, h3, h4, h5 { orphans: 2; widows: 2; text-wrap: pretty; }
+    h1, h2, h3, h4, h5 { text-wrap: balance; }
+
     .company-heading {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px 24px;
+      align-items: flex-start;
+      justify-content: flex-start;
+      flex-wrap: nowrap;
+      gap: 16px;
       margin-bottom: 24px;
       padding-bottom: 20px;
       border-bottom: 1px solid var(--border-hairline);
     }
 
-    .company-identity { display: flex; align-items: flex-start; gap: 16px; min-width: 0; }
-    .company-identity > div { display: flex; flex-direction: column; align-items: flex-start; text-align: left; }
-    .company-heading .card-title { margin-bottom: 2px; text-align: left; }
+    .company-identity { display: flex; align-items: flex-start; gap: 16px; min-width: 0; flex: 1 1 auto; }
+    .company-identity > div { display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 2px; }
+    .company-heading .card-title { margin-bottom: 0; text-align: left; }
+    .company-heading .company-meta { margin-top: 4px; text-align: left; margin-bottom: 0; }
 
     .company-mark {
       width: 40px;
@@ -530,7 +577,7 @@
       <canvas id="fluxoCanvas" aria-hidden="true"></canvas>
       <div class="hero-inner">
         <h1 class="hero-title">Flávia Pouillies</h1>
-        <p class="hero-subtitle" data-i18n="heroSubtitle">Design Estratégico, Branding &amp; Produtos Digitais</p>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">Design Estratégico, Branding <span class="nowrap-phrase">&amp; Produtos Digitais</span></p>
       </div>
     </section>
 
@@ -562,9 +609,9 @@
                 <div>
                   <h3 class="card-title">MCF Consultoria</h3>
                   <p class="meta-line" style="margin-bottom:0" data-i18n="mcfRole"></p>
+                  <p class="meta-line company-meta" data-i18n="mcfMeta"></p>
                 </div>
               </div>
-              <p class="meta-line" data-i18n="mcfMeta"></p>
             </div>
 
             <div class="exp-paragraphs">
@@ -594,9 +641,9 @@
                 <div>
                   <h3 class="card-title">Biologix</h3>
                   <p class="meta-line" style="margin-bottom:0" data-i18n="bioSubtitle"></p>
+                  <p class="meta-line company-meta" data-i18n="bioMeta"></p>
                 </div>
               </div>
-              <p class="meta-line" data-i18n="bioMeta"></p>
             </div>
 
             <div class="progression-rail">
@@ -636,9 +683,9 @@
                 <div>
                   <h3 class="card-title">Afya</h3>
                   <p class="meta-line" style="margin-bottom:0" data-i18n="afyaSubtitle"></p>
+                  <p class="meta-line company-meta" data-i18n="afyaMeta"></p>
                 </div>
               </div>
-              <p class="meta-line" data-i18n="afyaMeta"></p>
             </div>
 
             <div class="progression-rail">
@@ -695,6 +742,29 @@
                 </tr>
               </tbody>
             </table></div>
+            <div class="edu-mobile-list" aria-hidden="true">
+              <div class="edu-mobile-item">
+                <span class="company-mark"><img class="inst-img" src="https://www.faap.br/wp-content/uploads/2024/08/Originais_FAAP_PRINCIPAL_2.jpg" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" /></span>
+                <div class="edu-mobile-body">
+                  <strong class="edu-mobile-title" data-i18n="edu1Title"></strong>
+                  <span class="edu-mobile-meta">FAAP · <span data-i18n="edu1Meta"></span></span>
+                </div>
+              </div>
+              <div class="edu-mobile-item">
+                <span class="company-mark"><img class="inst-img" src="https://www.faap.br/wp-content/uploads/2024/08/Originais_FAAP_PRINCIPAL_2.jpg" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" /></span>
+                <div class="edu-mobile-body">
+                  <strong class="edu-mobile-title" data-i18n="edu2Title"></strong>
+                  <span class="edu-mobile-meta">FAAP · <span data-i18n="edu2Meta"></span></span>
+                </div>
+              </div>
+              <div class="edu-mobile-item">
+                <span class="company-mark"><img class="inst-img" src="https://www5.pucsp.br/midias_sociais/opengraph/avatar-opengraph-png24.png" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" /></span>
+                <div class="edu-mobile-body">
+                  <strong class="edu-mobile-title" data-i18n="edu3Title"></strong>
+                  <span class="edu-mobile-meta">PUC-SP · <span data-i18n="edu3Meta"></span></span>
+                </div>
+              </div>
+            </div>
           </article>
 
           <article class="bento-card span-5">
@@ -872,7 +942,21 @@
 
         document.querySelectorAll("[data-i18n]").forEach((el) => {
           const k = el.dataset.i18n;
-          if (k in d) el.textContent = d[k];
+          if (!(k in d)) return;
+          if (k === "heroSubtitle") {
+            const val = d[k];
+            const idx = val.indexOf(" & ");
+            if (idx !== -1) {
+              const before = val.slice(0, idx);
+              const after = val.slice(idx + 1);
+              const span = document.createElement("span");
+              span.className = "nowrap-phrase";
+              span.textContent = after;
+              el.replaceChildren(before + " ", span);
+              return;
+            }
+          }
+          el.textContent = d[k];
         });
 
         document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
